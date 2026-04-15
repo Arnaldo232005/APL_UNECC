@@ -215,13 +215,13 @@ const List<FlowSubject> _subjects = [
 
   // ── PERIODO IX ──
   FlowSubject(
-    code: 'FPTSP17',
+    code: 'FPTSP28',
     name: 'Sistemas Distribuidos',
     period: 9,
     credits: 4,
   ),
   FlowSubject(
-    code: 'FPTSP19',
+    code: 'FPTSP21',
     name: 'Modelación Sist. en Redes',
     period: 9,
     credits: 4,
